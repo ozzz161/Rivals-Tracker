@@ -2,7 +2,7 @@
 
 <p align="center"><b>See both teams and their most-played heroes as soon as the lineup goes live.</b><br>Compare the current ranked season with the last ten games right from the match board.</p>
 
-<p align="center"><a href="https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.1/RivalsTracker-0.3.1.exe"><img src="docs/screenshots/download-en.png" width="340" alt="Download Rivals Tracker 0.3.1 for Windows"></a></p>
+<p align="center"><a href="https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.2/RivalsTracker-0.3.2.exe"><img src="docs/screenshots/download-en.png" width="340" alt="Download Rivals Tracker 0.3.2 for Windows"></a></p>
 
 <p align="center"><strong>English</strong>　·　<a href="README.ru.md">Русский</a>　·　<a href="https://github.com/ozzz161/Rivals-Tracker/releases/latest">Release notes</a>　·　<a href="https://github.com/ozzz161/Rivals-Tracker/issues">Report an issue</a></p>
 
@@ -30,7 +30,7 @@ An asterisk next to the win rate marks a partial hero breakdown. If the provider
 
 ## Get started
 
-1. Download [RivalsTracker-0.3.1.exe](https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.1/RivalsTracker-0.3.1.exe) and run it. Choose English or Russian during setup.
+1. Download [RivalsTracker-0.3.2.exe](https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.2/RivalsTracker-0.3.2.exe) and run it. Choose English or Russian during setup.
 2. Open **Ввести UID**, enter the numeric UID from your Marvel Rivals profile and press **Сохранить**. No account password or API key is required.
 3. Start the game. The tracker waits for the lineup in Rivals Vision. For manual tracking, click **Запустить**. If the site needs your input, open **Сайт** and close the site window when finished.
 
@@ -47,7 +47,7 @@ An asterisk next to the win rate marks a partial hero breakdown. If the provider
 
 ## Updates
 
-**Install 0.3.1 once to enable automatic updates.** On startup the tracker checks for a newer stable release, verifies the signed update manifest and the installer’s SHA-256, installs it and reopens automatically. Your settings stay on this PC. Closing the tracker does not trigger an update.
+**Install 0.3.2 once, including if you have 0.3.1.** On startup the tracker checks for a newer stable release, verifies the signed update manifest and the installer’s SHA-256, installs it and reopens automatically. Your settings stay on this PC. Closing the tracker does not trigger an update.
 
 If GitHub is unreachable, the current version continues to work. Use **Проверить обновления** at the bottom right to retry. Automatic updates can be disabled in **Настройки**.
 
@@ -55,7 +55,7 @@ If GitHub is unreachable, the current version continues to work. Use **Пров�
 <summary><b>Requirements, privacy and downloads</b></summary>
 
 - Windows 10 version 1809 or later or Windows 11, x64, internet access and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Python is bundled.
-- The [Windows installer](https://github.com/ozzz161/Rivals-Tracker/releases/latest) has no Authenticode signature. [Verify its SHA-256](https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.1/SHA256SUMS.txt) if needed. GitHub’s “Source code” archives contain the public guides and artwork.
+- The [Windows installer](https://github.com/ozzz161/Rivals-Tracker/releases/latest) has no Authenticode signature. [Verify its SHA-256](https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.2/SHA256SUMS.txt) if needed. GitHub’s “Source code” archives contain the public guides and artwork.
 - Your manually entered UID opens [Rivals Vision](https://rivalsvision.com/). [RivalsMeta](https://rivalsmeta.com/) can supply fallback statistics for public profiles. Data availability and freshness depend on the sites.
 - Settings and WebView2 site data stay under `%LOCALAPPDATA%\OzzzRivalsTracker`. Keep that folder private. Live tracking uses no screen capture or game memory access.
 
