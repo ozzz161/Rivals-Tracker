@@ -57,7 +57,7 @@
 - Windows 10 версии 1809 или новее либо Windows 11, x64, интернет и [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Python уже входит в сборку.
 - У [установщика](https://github.com/ozzz161/Rivals-Tracker/releases/latest) нет подписи Windows Authenticode. При необходимости сверь [контрольную сумму SHA-256](https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.2/SHA256SUMS.txt). Автоматические архивы GitHub «Source code» содержат инструкции и изображения страницы.
 - Введённый вручную UID используется для открытия [Rivals Vision](https://rivalsvision.com/). Для открытых профилей трекер может дополнительно запросить статистику у [RivalsMeta](https://rivalsmeta.com/). Скорость обновления данных зависит от этих сайтов.
-- Настройки и данные WebView2 хранятся в `%LOCALAPPDATA%\OzzzRivalsTracker`. Не публикуй эту папку. Для Live трекер не делает снимков экрана и не читает память игры.
+- Настройки и данные WebView2 хранятся в `%LOCALAPPDATA%\OzzzRivalsTracker`. Для Live трекер не делает снимков экрана и не читает память игры.
 
 </details>
 
