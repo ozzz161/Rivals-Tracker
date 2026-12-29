@@ -57,7 +57,7 @@ If GitHub is unreachable, the current version continues to work. Use **Пров�
 - Windows 10 version 1809 or later or Windows 11, x64, internet access and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Python is bundled.
 - The [Windows installer](https://github.com/ozzz161/Rivals-Tracker/releases/latest) has no Authenticode signature. [Verify its SHA-256](https://github.com/ozzz161/Rivals-Tracker/releases/download/v0.3.2/SHA256SUMS.txt) if needed. GitHub’s “Source code” archives contain the public guides and artwork.
 - Your manually entered UID opens [Rivals Vision](https://rivalsvision.com/). [RivalsMeta](https://rivalsmeta.com/) can supply fallback statistics for public profiles. Data availability and freshness depend on the sites.
-- Settings and WebView2 site data stay under `%LOCALAPPDATA%\OzzzRivalsTracker`. Keep that folder private. Live tracking uses no screen capture or game memory access.
+- Settings and WebView2 site data stay under `%LOCALAPPDATA%\OzzzRivalsTracker`. Live tracking uses no screen capture or game memory access.
 
 </details>
 
